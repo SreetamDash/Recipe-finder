@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Recipe Finder</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>🍽️ Recipe Finder</h1>
+
+        <!-- Search Section -->
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search recipes...">
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <!-- Loading Message -->
+        <p id="loading"></p>
+
+        <!-- Recipe Cards -->
+        <div id="recipeContainer"></div>
+
+    </div>
+
+    <!-- Recipe Modal -->
+    <div id="recipeModal" class="modal">
+
+        <div class="modal-content">
+
+            <span id="closeBtn">&times;</span>
+
+            <div id="recipeDetails"></div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
